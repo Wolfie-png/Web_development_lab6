@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+  padding: 12px;
+  background: #222;
+  border-radius: 6px;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+}
+
+input,
+button {
+  padding: 8px;
+  margin-right: 8px;
+}
+
+.product {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
